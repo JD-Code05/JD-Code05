@@ -23,7 +23,7 @@
 
 - 🎓 Studying **BS Computer Science** at DLSU-D
 - 🤖 Passionate about **AI workflows**, **LLM-powered tools**, and **containerized full-stack apps**
-- 🛠️ Currently working on an **ZoneBot** using RAG + Gemini
+- 🛠️ Currently working on an **FreshOps** a Dynamic FEFO Supply Chain Dashboard
 - 📚 Learning: React, Docker, Kubernetes, AI Workflows, and Agentic AI
 - ⚡ Fun fact: I got into coding because I love automation — if it can be simplified, it should be!
 
